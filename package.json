@@ -2,6 +2,7 @@
   "name": "mlb-quiz",
   "private": true,
   "type": "module",
+  "packageManager": "pnpm@9.15.0",
   "imports": {
     "#/*": "./src/*"
   },
@@ -13,7 +14,7 @@
     "format": "biome format",
     "lint": "biome lint",
     "check": "biome check",
-    "deploy": "npm run build && wrangler deploy",
+    "deploy": "pnpm run build && wrangler deploy",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
     "db:push": "drizzle-kit push",
@@ -69,5 +70,8 @@
       "workerd",
       "better-sqlite3"
     ]
+  },
+  "volta": {
+    "node": "22.23.2"
   }
 }
